@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"a623cd9d239b0a3a","x":-87,"y":-52,"width":400,"height":400,"type":"file","file":"Cần note gì nhỉ.md"},
+		{"id":"8b40ad594c174d2a","x":-337,"y":-160,"width":250,"height":60,"color":"2","type":"text","text":"việc A"}
+	],
+	"edges":[]
+}

@@ -1,0 +1,2 @@
+
+[12:22:14] COM36 -> ATI Response: OK (ATI Quectel EC20F Revision: EC20CEHDLGR06A05M1G  OK)
